@@ -1,3 +1,15 @@
+# 🌐 GoProxy — Infraestrutura de proxy
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Go-blue) ![Contexto](https://img.shields.io/badge/Contexto-Proxy-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Projeto de infraestrutura de proxy multiprotocolo. Consulte a documentação e autoria originais abaixo; a configuração não foi validada nesta revisão.
+
+---
+
+## 📚 Documentação original
+
 ## GOPROXY Introduction
 
 <div align="center">
